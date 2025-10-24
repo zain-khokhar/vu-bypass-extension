@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Firewall Bypass VU - Extension
 
 **Version:** 2.0.1
@@ -100,3 +101,6 @@ For feature requests or bug reports, please contact via WhatsApp or email.
 ---
 
 Made with ❤️ by Waseem Akram (HackerWasii)
+=======
+# vu-bypass-extension
+>>>>>>> 65ab3ed20c68e14b7f76635397ecd642a6d5df39
